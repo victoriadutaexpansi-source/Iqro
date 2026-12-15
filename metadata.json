@@ -1,0 +1,8 @@
+{
+  "name": "Remix Belajar Iqro",
+  "description": "Aplikasi cara membaca dan belajar Iqro Jilid 1-6 untuk anak dengan suara dan tulisan warna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
